@@ -54,10 +54,10 @@
                 <div class="about-content">
                     <div class="about-text">
                         <h1 class="section-title">Hello, I'm Colin Wang</h1>
-                        <p class="section-subtitle">Computer Science Student & Aspiring Developer</p>
+                        <p class="section-subtitle">Computer Science & Mathematics Student at UT Austin</p>
                         <p class="about-description">
-                            I'm a computer science student at UT Austin with a passion for software development and problem-solving. 
-                            I'm eager to apply my technical skills and learn from experienced professionals in the industry.
+                            I'm a Turing Scholar studying computer science and mathematics, most recently a software engineering intern at Waymo. 
+                            I enjoy working on systems, distributed computing, and machine learning.
                         </p>
                         <div class="about-buttons">
                             <a href="#contact" class="btn btn-primary">Get In Touch</a>
@@ -81,6 +81,32 @@
                     <div class="experience-card">
                         <div class="experience-header">
                             <div class="experience-title">
+                                <h3>Software Engineering Intern</h3>
+                                <h4>Waymo</h4>
+                            </div>
+                            <div class="experience-meta">
+                                <span class="experience-date">May 2026 – Aug. 2026</span>
+                                <span class="experience-location">Mountain View, CA</span>
+                            </div>
+                        </div>
+                        <p class="experience-summary">Built multi-agent infrastructure and agent-to-UI workflows shared across teams.</p>
+                        <ul class="experience-achievements">
+                            <li>Designed a shared multi-agent framework using Google’s A2UI protocol, defining reusable agent-generated UI components and backend interfaces adopted across 5+ teams</li>
+                            <li>Reduced end-to-end RPC request latency by 40% by replacing redundant LLM generations with tool calls</li>
+                            <li>Fine-tuned agentic workflows for petabyte-scale data mining and ML model ranking, evaluating 20+ models</li>
+                            <li>Extended production data pipelines to serialize, route, and process A2UI payloads over A2A RPC, supporting end-to-end agent-to-UI workflows</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Multi-Agent Systems</span>
+                            <span class="tech-tag">A2UI</span>
+                            <span class="tech-tag">A2A RPC</span>
+                            <span class="tech-tag">LLMs</span>
+                            <span class="tech-tag">Data Pipelines</span>
+                        </div>
+                    </div>
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div class="experience-title">
                                 <h3>Software Developer Intern</h3>
                                 <h4>IBM</h4>
                             </div>
@@ -89,17 +115,17 @@
                                 <span class="experience-location">Austin, TX</span>
                             </div>
                         </div>
-                        <p class="experience-summary">Developed and deployed enterprise-scale AI solutions serving 10,000+ users, focusing on generative AI chatbots and machine learning recommendation systems.</p>
+                        <p class="experience-summary">Built backend services for a full-stack Generative AI chatbot used by IBM clients.</p>
                         <ul class="experience-achievements">
-                            <li>Developed and deployed a Generative AI chatbot for IBM Training serving 10,000+ users, leveraging Watsonx Orchestrate, large language models, and advanced prompt engineering to deliver context-aware, personalized learning content</li>
-                            <li>Built a neural network two-tower course recommendation system in Python and PyTorch, applying BERT embeddings to encode course text, difficulty, job roles, and user course histories into a shared vector space; increased course engagement and completion rates by 36%</li>
-                            <li>Built backend REST APIs with Node.js/Express and DB2 SQL to handle enterprise-scale user recognition, subscription retrieval, and access to user course histories, integrating with the AI chatbot and recommender system to support personalized interactions</li>
+                            <li>Built backend functionality for a full-stack Generative AI chatbot used by IBM clients, supporting 5,000+ users with personalized responses</li>
+                            <li>Developed Node.js/Express APIs connecting chatbot services with enterprise data sources, implementing user recognition, ticket logging, and account-specific data retrieval</li>
+                            <li>Built backend data pipelines for personalized content recommendations using user activity and metadata</li>
+                            <li>Optimized SQL queries (indexes, joins, caching), achieving up to 40% reduction in latency</li>
                         </ul>
                         <div class="tech-stack">
                             <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Node.js</span>
                             <span class="tech-tag">Express</span>
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">PyTorch</span>
                             <span class="tech-tag">SQL</span>
                             <span class="tech-tag">React</span>
                             <span class="tech-tag">IBM Cloud</span>
@@ -116,11 +142,11 @@
                                 <span class="experience-location">College Park, MD</span>
                             </div>
                         </div>
-                        <p class="experience-summary">Conducted research on demographic bias in large language models for hiring decisions, resulting in publication at ACL 2024.</p>
+                        <p class="experience-summary">Advised by Haozhe An and Rachel Rudinger. Conducted research on demographic bias in large language models for hiring decisions, resulting in publication at ACL 2024.</p>
                         <ul class="experience-achievements">
-                            <li>Published in ACL 2024: "Do Large Language Models Discriminate in Hiring Decisions on the Basis of Race, Ethnicity, and Gender?" <a href="https://arxiv.org/abs/2402.12345" target="_blank" style="color: #2563eb; text-decoration: none;">[arXiv]</a></li>
+                            <li>Published in ACL 2024: "Do Large Language Models Discriminate in Hiring Decisions on the Basis of Race, Ethnicity, and Gender?" <a href="https://aclanthology.org/2024.acl-short.37/" target="_blank" style="color: #2563eb; text-decoration: none;">[Paper]</a></li>
                             <li>Analyzed demographic bias in LLaMA and BLOOM models for job-hiring decisions, using prompt-based evaluations across 300 names and 41 occupations</li>
-                            <li>Automated large-scale data generation; built TF–IDF + SVM classifiers to distinguish acceptance vs. rejection emails (98% F1)</li>
+                            <li>Automated large-scale data generation; built TF–IDF + SVM classifiers to distinguish acceptance vs. rejection emails (98% accuracy)</li>
                             <li>Designed structured prompts and token-level analyses, uncovering statistically significant disparities in model-generated hiring outcomes; visualized results with Pandas and Matplotlib</li>
                         </ul>
                         <div class="tech-stack">
@@ -147,9 +173,9 @@
                             <i class="fas fa-graduation-cap"></i>
                         </div>
                         <div class="education-content">
-                            <h3>B.S. in Computer Science, Turing Scholars Honors Program</h3>
+                            <h3>B.S. in Computer Science &amp; Mathematics, Turing Scholars Honors Program</h3>
                             <h4>The University of Texas at Austin</h4>
-                            <span class="education-date">Aug. 2024 – May 2027 (expected)</span>
+                            <span class="education-date">Aug. 2024 – May 2028 (expected)</span>
                             <p>Pursuing a rigorous computer science curriculum with honors-level coursework in systems programming, 
                                algorithms, and mathematics. The Turing Scholars program provides advanced, research-oriented 
                                computer science education with smaller class sizes and direct faculty interaction.</p>
@@ -161,11 +187,12 @@
                                 <h5>Relevant Coursework:</h5>
                                 <div class="course-tags">
                                     <span class="course-tag">Honors Computer Architecture</span>
-                                    <span class="course-tag">Honors Operating Systems</span>
-                                    <span class="course-tag">Honors Data Structures</span>
-                                    <span class="course-tag">Honors Discrete Math</span>
+                                    <span class="course-tag">Operating Systems</span>
+                                    <span class="course-tag">Data Structures</span>
+                                    <span class="course-tag">Algorithms</span>
+                                    <span class="course-tag">Machine Learning</span>
+                                    <span class="course-tag">Discrete Math</span>
                                     <span class="course-tag">Linear Algebra</span>
-                                    <span class="course-tag">Game Theory</span>
                                     <span class="course-tag">Number Theory</span>
                                 </div>
                             </div>
@@ -241,6 +268,12 @@
                             <span class="skill-tag">Express.js</span>
                             <span class="skill-tag">Flask</span>
                             <span class="skill-tag">Spring Boot</span>
+                            <span class="skill-tag">Go</span>
+                            <span class="skill-tag">C</span>
+                            <span class="skill-tag">C++</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">Django</span>
+                            <span class="skill-tag">gRPC</span>
                         </div>
                     </div>
                     <div class="skill-category">
@@ -252,6 +285,16 @@
                             <span class="skill-tag">AWS</span>
                             <span class="skill-tag">Docker</span>
                             <span class="skill-tag">Redis</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Machine Learning &amp; Data</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">PyTorch</span>
+                            <span class="skill-tag">TensorFlow</span>
+                            <span class="skill-tag">scikit-learn</span>
+                            <span class="skill-tag">Pandas</span>
+                            <span class="skill-tag">NumPy</span>
                         </div>
                     </div>
                     <div class="skill-category">
@@ -277,18 +320,39 @@
                     <div class="project-card">
                         <div class="project-image">
                             <div class="project-placeholder">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Distributed Key-Value Store</h3>
+                            <p>Engineered a fault-tolerant key-value store in Go with Raft consensus implemented from scratch: leader election, log replication, majority commits, and durable WAL persistence. Sustains 110+ writes/sec and 68K+ reads/sec on 3 nodes with sub-600ms leader failover, validated by 63 automated tests and real-process fault injection.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Go</span>
+                                <span class="tech-tag">Raft</span>
+                                <span class="tech-tag">gRPC</span>
+                                <span class="tech-tag">Docker</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/colinwang05/raft-kv" class="project-link" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
                                 <i class="fas fa-microchip"></i>
                             </div>
                         </div>
                         <div class="project-content">
-                            <h3>OS Kernel — Preemptive Multithreading & Synchronization</h3>
-                            <p>Implemented preemptive multi-threading with per-thread 8KB stacks, thread control blocks, context-switch trampolines, and a multi-core yield-based scheduler. Developed blocking synchronization primitives including BlockingLocks, Semaphores, Promises, and Barriers.</p>
+                            <h3>OS Kernel</h3>
+                            <p>Built a preemptive multithreaded, multicore kernel with per-core scheduling and synchronization primitives, reaching 3.7× speedup on 4 cores and 50K+ thread lifecycles/sec. Added user/kernel separation, virtual memory, and an Ext2 file system driver, plus a TCP-like reliable transport protocol in Go.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">C/C++</span>
-                                <span class="tech-tag">x86 Assembly</span>
+                                <span class="tech-tag">x86</span>
                                 <span class="tech-tag">SMP</span>
-                                <span class="tech-tag">Multithreading</span>
-                                <span class="tech-tag">Synchronization</span>
+                                <span class="tech-tag">Virtual Memory</span>
+                                <span class="tech-tag">Ext2</span>
+                                <span class="tech-tag">Go</span>
                             </div>
                         </div>
                     </div>
@@ -402,7 +466,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 Colin Wang. All rights reserved.</p>
+            <p>&copy; 2026 Colin Wang. All rights reserved.</p>
         </div>
     </footer>
 
